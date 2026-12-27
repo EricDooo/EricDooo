@@ -9,7 +9,7 @@ SWE @ [Symmetry Laser](https://symmetrylaser.com) - Prev SWE @ [UC Davis Plant S
 🌐 **Website:** [ericdoo.com](https://ericdoo.com/) - 🇱 **LinkedIn:** [**Eric Du**](https://www.linkedin.com/in/ericdu602) - ✉️ **Email:** [**ericdu610@gmail.com**](mailto:ericdu602@gmail.com)
 ### Currently
 
-Going deeper on **AI/ML** chains and **Kubernetes**. Interested in creating a home lab.
+Going deeper on **AI/ML** chains and **Kubernetes**.
 
 ![Rust](https://img.shields.io/badge/Rust-1A5D8A?style=for-the-badge&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
